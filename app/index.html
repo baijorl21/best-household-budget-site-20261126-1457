@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthLedger — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/"><span class="brand-mark">H</span> HearthLedger</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#/" data-route="overview">Overview</a>
+    <a href="#/budget" data-route="budget">Budget</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <span class="month-chip" id="month-chip">November 2026</span>
+</header>
+<main id="app" class="page" aria-live="polite"></main>
+<footer class="footer">HearthLedger keeps your household money in one calm place. Data stays in this browser.</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
